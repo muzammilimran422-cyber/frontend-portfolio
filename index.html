@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>PROJECT</title>
+   <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+   <!-- Custom Links Call Into bottom  at the head -->
+   <link rel="stylesheet" href="Assets/css/style.css">
+   <link rel="stylesheet" href="Assets/Font/fontawesome-free-7.0.0-web/fontawesome-free-7.0.0-web/css/all.min.css">
+   <script src="Assets/js/bootstrap.bundle.min.js"></script>
+   <script src="Assets/js/jquery-3.7.1.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <script src="Assets/js/app.js"></script>
+   <script>
+      $(document).ready(function () {
+         $(".counter").counterUp({
+            delay: 20,
+            time: 6000
+         })
+      });
+   </script>
+
+</head>
+
+<body style="background-image: url(Assets/img/width\ img.jpg); background-size: cover;">
+
+   <!-- <div class="container mt-5">
+      <div class="row justify-content-center">
+         <div class="col-lg-4 col-md-6 col-sm-8">
+
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden my-card premium-glow" data-aos="zoom-in"
+               data-aos-duration="1000">
+               <div class="card-header text-center py-5 position-relative overflow-hidden"
+                  style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                  <h2 class="text-white fw-bold mb-0"
+                     style="font-family: 'Orbitron', sans-serif; font-size: 42px; text-shadow: 0 0 20px rgba(255,255,255,0.5);">
+                     LOGIN NOW
+                  </h2>
+                  <div class="header-glow"></div>
+               </div>
+
+               <div class="card-body p-5" style="background: rgba(15,15,35,0.95); backdrop-filter: blur(15px);">
+                  <form>
+                     <div class="mb-4 position-relative">
+                        <input type="text" id="user" placeholder=" " class="form-control form-control-lg premium-input"
+                           required>
+                        <label class="floating-label">Enter User Name</label>
+                        <i class="fas fa-user input-icon"></i>
+                     </div>
+
+                     <div class="mb-4 position-relative">
+                        <input type="password" id="pass" placeholder=" "
+                           class="form-control form-control-lg premium-input" required>
+                        <label class="floating-label">Enter Password</label>
+                     </div>
+
+                     <div class="d-grid">
+                        <button type="button" onclick="clck()"
+                           class="btn btn-lg premium-btn position-relative overflow-hidden">
+                           <span class="btn-text">LOGIN</span>
+                           <span class="btn-shine"></span>
+                        </button>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div> -->
+
+   <!-- Particle Background -->
+   <div id="particles-js"></div>
+
+   <div class="container mt-5">
+      <div class="row justify-content-center">
+         <div class="col-lg-4 col-md-6 col-sm-8">
+
+            <!-- Premium Card -->
+            <div class="card my-card premium-glow" data-aos="zoom-in">
+               <div class="card-header text-center py-5 position-relative overflow-hidden">
+                  <h2 class="text-white fw-bold mb-0 neon-text">LOGIN NOW CAREFULLY</h2>
+                  <p class="text-cyan mt-2 neon-subtitle">Access Your Universe</p>
+                  <div class="header-glow"></div>
+               </div>
+
+               <div class="card-body p-5" style="background: rgba(15,15,35,0.95); backdrop-filter: blur(15px);">
+                  <form>
+                     <div class="mb-4 position-relative">
+                        <input type="text" id="user" class="form-control premium-input" placeholder=" " required>
+                        <label class="floating-label">Enter Username</label>
+                        <i class="fas fa-user input-icon"></i>
+                     </div>
+
+                     <div class="mb-4 position-relative">
+                        <input type="password" id="pass" class="form-control premium-input" placeholder=" " required>
+                        <label class="floating-label">Enter Password</label>
+                        <!-- <i class="fas fa-lock input-icon"></i> -->
+
+                        <span class="toggle-password" onclick="togglePass()">
+                           <i class="fas fa-eye-slash eye-icon"></i>
+                        </span>
+                     </div>
+
+                     <div class="d-grid">
+                        <button type="button" onclick="clck()" class="btn premium-btn">
+                           <span class="btn-text">LOGIN NOW</span>
+                           <span class="btn-shine"></span>
+                           <span class="btn-glow"></span>
+                        </button>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+
+   <script>
+      AOS.init();
+   </script>
+
+</body>
+
+</html>
